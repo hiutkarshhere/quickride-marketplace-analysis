@@ -139,4 +139,4 @@ SQL files run against `data/quickride_sim.db` with any SQLite client.
 
 ## About
 
-`[Your name]` · Product Analyst candidate · `[LinkedIn]` · `[Portfolio site]`
+`Utkarsh Pandey` · Product Analyst candidate · [LinkedIn](https://www.linkedin.com/in/hiutkarshhere/)
