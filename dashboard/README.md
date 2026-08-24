@@ -42,4 +42,3 @@ Ban Impact (pp) = ([Post-Ban High Surge Rate] - [Pre-Ban High Surge Rate]) * 100
    the visual pattern it's built to explain should be front and center here).
 3. **Segments** — assignment rate and wait time by city tier and trip type.
 
-`[Add your Power BI link here once published]`
